@@ -1,0 +1,20 @@
+export const industryBenchmarks = {
+  'Information Technology': { peMin: 20, peMax: 40, pbMin: 4,    pbMax: 12   },
+  'Banking':                { peMin: 8,  peMax: 18, pbMin: 1.0,  pbMax: 3.0  },
+  'Financial Services':     { peMin: 12, peMax: 30, pbMin: 2.0,  pbMax: 6.0  },
+  'Pharmaceuticals':        { peMin: 18, peMax: 45, pbMin: 3.0,  pbMax: 8.0  },
+  'Consumer Goods':         { peMin: 30, peMax: 70, pbMin: 8.0,  pbMax: 20.0 },
+  'Automobile':             { peMin: 12, peMax: 30, pbMin: 2.0,  pbMax: 6.0  },
+  'Energy':                 { peMin: 8,  peMax: 20, pbMin: 1.0,  pbMax: 3.5  },
+  'Metals & Mining':        { peMin: 6,  peMax: 18, pbMin: 0.8,  pbMax: 2.5  },
+  'Infrastructure':         { peMin: 15, peMax: 35, pbMin: 2.0,  pbMax: 5.0  },
+  'Telecom':                { peMin: 15, peMax: 40, pbMin: 2.0,  pbMax: 6.0  },
+  'Real Estate':            { peMin: 20, peMax: 50, pbMin: 1.5,  pbMax: 4.0  },
+  'FMCG':                   { peMin: 35, peMax: 75, pbMin: 10.0, pbMax: 25.0 },
+  'Healthcare':             { peMin: 25, peMax: 55, pbMin: 4.0,  pbMax: 10.0 },
+  'Retail':                 { peMin: 50, peMax: 120,pbMin: 8.0,  pbMax: 20.0 },
+  'Chemicals':              { peMin: 20, peMax: 45, pbMin: 3.0,  pbMax: 8.0  },
+  'Power':                  { peMin: 10, peMax: 25, pbMin: 1.5,  pbMax: 4.0  },
+  'Cement':                 { peMin: 20, peMax: 45, pbMin: 3.0,  pbMax: 7.0  },
+  'Default':                { peMin: 15, peMax: 35, pbMin: 2.0,  pbMax: 6.0  }
+};

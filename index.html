@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZeroTrack — Zerodha Portfolio Tracker</title>
+    <meta name="description" content="ZeroTrack: Real-time Zerodha portfolio tracker with valuation health analysis, P/E & P/B gauges, and smart BUY/SELL/HOLD alerts." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html { font-size: 14px; }
+      body {
+        background-color: #0a0f1e;
+        color: #e2e8f0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        min-height: 100vh;
+      }
+      #root { min-height: 100vh; }
+
+      /* Scrollbar */
+      ::-webkit-scrollbar { width: 6px; height: 6px; }
+      ::-webkit-scrollbar-track { background: #0a0f1e; }
+      ::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 3px; }
+      ::-webkit-scrollbar-thumb:hover { background: #374151; }
+
+      /* Global animations */
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulse-dot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      @keyframes shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+      }
+
+      .fade-in { animation: fadeIn 0.35s ease both; }
+      .spin { animation: spin 1s linear infinite; }
+
+      .skeleton {
+        background: linear-gradient(90deg, #111827 25%, #1f2937 50%, #111827 75%);
+        background-size: 200% 100%;
+        animation: shimmer 1.5s infinite;
+        border-radius: 4px;
+      }
+
+      /* Number font */
+      .mono { font-family: 'JetBrains Mono', 'Courier New', monospace; }
+
+      /* Utility */
+      .text-green { color: #10b981; }
+      .text-red { color: #ef4444; }
+      .text-yellow { color: #f59e0b; }
+      .text-blue { color: #3b82f6; }
+      .text-muted { color: #6b7280; }
+      .text-secondary { color: #9ca3af; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
